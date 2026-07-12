@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:f="jakarta.faces.core"
+      xmlns:h="jakarta.faces.html">
+<f:view>
+    <h:head>
+        <title>student registration form</title>
+    </h:head>
+    <h:body>
+        <h:form>
+            First name: <h:inputText id="firstName" value="#{student.firstName}"/>
+            <br/><br/>
+            Last name: <h:inputText id="lastName" value="#{student.lastName}"/>
+            <br/><br/>
+            Year of Study:
+            <h:selectOneMenu value="#{student.yearOfStudy}">
+                <f:selectItem itemValue="Year 1" itemLabel="Year 1"/>
+                <f:selectItem itemValue="Year 2" itemLabel="Year 2"/>
+                <f:selectItem itemValue="Year 3" itemLabel="Year 3"/>
+            </h:selectOneMenu>
+            <br/><br/>
+            Programme: <h:inputText id="programme" value="#{student.programme}"/>
+            <br/><br/>
+            <h:commandButton value="Submit" action="student_response"/>
+        </h:form>
+    </h:body>
+</f:view>
+</html>
